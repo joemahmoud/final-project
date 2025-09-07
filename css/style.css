@@ -1,0 +1,152 @@
+.carousel-indicators [data-bs-target]
+{
+    height: 10px;
+    width: 10px;
+    border-radius: 50%;
+}
+.redus
+{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 0;
+}
+.time
+{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.left 
+{
+    background-image: url(https://merto-be87.kxcdn.com/merto/wp-content/uploads/2024/09/slide-hoodie-2.png);
+    background-repeat: no-repeat;
+}
+.model
+{
+    width: 40px;
+    height: 40px;
+}
+.model img
+{
+    width: 100%;
+}
+i:hover
+{
+    color: red ;
+
+}
+.none:hover
+{
+    
+    
+    border: solid 1px black;
+    border-bottom: 0;
+    
+   
+}
+.none:hover .non
+{
+    display: flex !important;
+    z-index: 1000;
+    top: 97%;
+    z-index: 1000;
+    width: 100%;
+    left: 0;
+    background-color: white;
+    border: solid 1px black;
+    border-top: 0;
+    
+
+    
+}
+.non button:hover
+{
+    background-color: black !important;
+    color: white;
+}
+.section1 img
+{
+    height: 550px;
+}
+.hei
+{
+    height: 266px;
+    
+}
+.hei img
+{
+    height: 100%;
+}
+.circle
+{
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+    left: 60%;
+    top: 20%;
+    background-color: red;
+}
+.img 
+{
+    width: 100px;
+    height: 120px;
+}
+.time2
+{
+    width: 40px;
+    height: 30px;
+}
+.owl-nav
+{
+    
+    display: flex;
+    justify-content: space-between;
+    transform: translateY(-50%);
+    width: 100%;
+    top: 50%;
+    position: absolute;
+    display: none;
+
+
+}
+.owl:hover .owl-nav
+{
+        display: flex;
+}
+.gree
+{
+    height: 200px;
+}
+.map
+{
+    height: 550px;
+}
+.tab-round
+{
+    right: 100%;
+    left: auto;
+    transition:0.2s;
+}
+.redus:hover .tab-round
+{
+    right: 0;
+    width: 100%;
+}
+.focus:hover img
+{
+    transform: scale(1.1);
+
+}
+.btn-tab1:hover .btn-tab2
+{
+    display: flex !important;
+    
+}
+.btn-tab2 button:hover
+{
+    background-color: black !important;
+    color: white;
+}
